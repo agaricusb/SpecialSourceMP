@@ -48,7 +48,7 @@ import java.util.List;
  *
  * Based on maven-shade-plugin
  */
-@Mojo(name = "remap", defaultPhase = LifecyclePhase.PACKAGE)
+@Mojo(name = "remap", defaultPhase = LifecyclePhase.PACKAGE, threadSafe = true)
 public class RemapMojo extends AbstractMojo {
 
     /**
